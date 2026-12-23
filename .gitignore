@@ -1,0 +1,27 @@
+# Start with an explicit public allowlist. Review new files before adding them.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/DEPENDENCIES.md
+!/LICENSE
+!/build.cmd
+!/src/
+!/src/SkyDiveSpeechBox.cs
+!/tests/
+!/tests/Check.cs
+!/docs/
+!/docs/assistant.md
+
+!/src/rule.txt
+!/tools/
+!/tools/preferences.py
+!/tests/test_preferences.py
+
+!/src/Brand.cs
+!/src/Setup.cs
+!/tests/Release.cs
+!/tests/release.cmd
+!/docs/window.png
+!/package.ps1
+!/QUICKSTART.txt

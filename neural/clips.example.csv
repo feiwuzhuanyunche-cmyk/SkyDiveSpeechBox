@@ -1,0 +1,6 @@
+file,text,split,style
+01.wav,早上好，今天有什么安排？,train,日常
+02.wav,等等我，咱们一起出发吧！,train,轻快
+03.wav,夜深了，你也早点休息吧。,train,轻柔
+04.wav,好消息，今天的任务完成啦！,train,活泼
+05.wav,窗外的树枝上停着两只小鸟。,val,

@@ -2,11 +2,30 @@
 
 # SkyDiveSpeechBox
 
-**让 Skydive 把中文回答读给你听。**
+**让 Skydive 用你选的声音说话。**
 
-Windows x64　·　v0.1.0-beta　·　中文本地语音　·　MIT
+Windows x64　·　v0.2.0-beta　·　MIT
 
-[快速开始](#快速开始)　 / 　[接入 Skydive](docs/assistant.md)　 / 　[从源码构建](#从源码构建)　 / 　[常见问题](#常见问题)
+[自定义音色与训练](neural/README.md)　 / 　[系统语音快速开始](#快速开始)　 / 　[依赖和许可](DEPENDENCIES.md)
+
+</div>
+
+## 选一个版本
+
+| 适合你的是 | 功能 | 从哪里开始 |
+| --- | --- | --- |
+| **Neural 本地模型版** | 用自己的 WAV 定制音色、流式播报、自然打断、语气切换、任务回执和本机偏好。可用 NVIDIA GPU 微调。 | [完整安装与训练指南](neural/README.md) · [标注样例](neural/clips.example.csv) |
+| **系统语音版** | 使用 Windows 中文语音，无需 Python、GPU 或模型。保留原版安装器和便携版。 | [快速开始](#快速开始) · [接入 Skydive](docs/assistant.md) |
+
+### v0.2.0-beta 新增本地模型版
+
+下载完整源码后进入 `neural`，用 `.\setup.cmd cuda` 或 `.\setup.cmd cpu` 安装。准备一条自己的普通话录音就能先试听，再用更多录音做两阶段微调。仓库不含个人声音、训练数据或模型权重。旧版发行包和根目录构建脚本只包含系统语音版。
+
+两个版本都能独立试听。联动依赖 Skydive 的电脑操作和可见输入框。请只启用一套规则，第一次在空桌面验证。模型版用 **Ctrl + Alt + L**，系统语音版用 **Ctrl + Alt + J**。两者都不使用 OCR。本项目由社区独立开发，与 OpenAI 无隶属关系。
+
+## 系统语音版 · v0.1.0-beta
+
+<div align="center">
 
 <img src="docs/window.png" width="588" alt="语音投递主窗口，可编辑要朗读的文字、选择系统声音与语速、试听或接入 Skydive">
 

@@ -61,3 +61,13 @@
 !/neural/tests/stream_bench.py
 !/neural/tests/test_profiles.py
 !/neural/tests/Verify.cs
+
+# Installer sources. Release artifacts stay in ignored dist/.
+!/neural/installer/
+!/neural/installer/README.md
+!/neural/installer/Setup.cs
+!/neural/installer/app.manifest
+!/neural/installer/bootstrap.py
+!/neural/installer/package.py
+!/neural/installer/test_installer.py
+!/neural/installer/upstream.json

@@ -6,6 +6,8 @@
 
 Windows x64　·　v0.2.0-beta　·　MIT
 
+[下载 Windows 一键安装器](https://github.com/feiwuzhuanyunche-cmyk/SkyDiveSpeechBox/releases/download/v0.2.0-beta/SkyDiveSpeechBox-Neural-v0.2.0-beta-Windows-x64.exe)　 / 　[图形化训练指南](neural/installer/README.md)
+
 [自定义音色与训练](neural/README.md)　 / 　[系统语音快速开始](#快速开始)　 / 　[依赖和许可](DEPENDENCIES.md)
 
 </div>
@@ -19,7 +21,9 @@ Windows x64　·　v0.2.0-beta　·　MIT
 
 ### v0.2.0-beta 新增本地模型版
 
-下载完整源码后进入 `neural`，用 `.\setup.cmd cuda` 或 `.\setup.cmd cpu` 安装。准备一条自己的普通话录音就能先试听，再用更多录音做两阶段微调。仓库不含个人声音、训练数据或模型权重。旧版发行包和根目录构建脚本只包含系统语音版。
+推荐先用[一键安装器](neural/installer/README.md)自动配置环境，从 WAV 建表、生成音色、试听和微调。首次安装需联网下载数 GB。
+
+若要手动安装，下载完整源码后进入 `neural`，用 `.\setup.cmd cuda` 或 `.\setup.cmd cpu` 安装。准备一条自己的普通话录音就能先试听，再用更多录音做两阶段微调。仓库不含个人声音、训练数据或模型权重。旧版发行包和根目录构建脚本只包含系统语音版。
 
 两个版本都能独立试听。联动依赖 Skydive 的电脑操作和可见输入框。请只启用一套规则，第一次在空桌面验证。模型版用 **Ctrl + Alt + L**，系统语音版用 **Ctrl + Alt + J**。两者都不使用 OCR。本项目由社区独立开发，与 OpenAI 无隶属关系。
 

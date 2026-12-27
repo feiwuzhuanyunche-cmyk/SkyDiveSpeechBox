@@ -1,5 +1,7 @@
 # SkyDiveSpeechBox Neural · v0.2.0-beta
 
+**推荐图形界面**　[Windows 一键安装与音色工作台](installer/README.md)自动准备环境，可直接选择 WAV 并填写台词。下文是手动部署和高级用法。
+
 在 Windows 上用自己的录音生成语音，接入 Skydive 后按句播报，开口就能打断。**可以先试听，再决定要不要训练。** 只想用系统声音，请看[轻量版](../README.md#快速开始)。
 
 | 目标 | 路径 |
